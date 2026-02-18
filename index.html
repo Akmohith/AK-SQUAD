@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AK ELITE ESPORTS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* ===== INTRO SCREEN ===== */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 999;
+    animation: fadeOut 3s forwards;
+    animation-delay: 3s;
+}
+
+#intro h1 {
+    font-size: 50px;
+    color: red;
+    text-shadow: 0 0 40px red;
+    animation: zoom 3s;
+}
+
+@keyframes zoom {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeOut {
+    to { opacity: 0; visibility: hidden; }
+}
+
+/* ===== HEADER ===== */
+header {
+    padding: 30px;
+    background: linear-gradient(90deg, #ff0000, #000000, #00ffff);
+    box-shadow: 0 0 40px red;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    margin: auto;
+    border-radius: 50%;
+    border: 3px solid red;
+    box-shadow: 0 0 30px red;
+    background: radial-gradient(circle, red, black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+h1 {
+    margin-top: 15px;
+    font-size: 45px;
+    text-shadow: 0 0 20px cyan;
+}
+
+/* ===== SECTION ===== */
+.section {
+    margin: 40px auto;
+    width: 90%;
+    padding: 30px;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    box-shadow: 0 0 25px cyan;
+    background: rgba(0,0,0,0.8);
+}
+
+/* ===== SQUAD GRID ===== */
+.squad-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* ===== PLAYER CARD ===== */
+.player-card {
+    padding: 20px;
+    border: 2px solid red;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #000000, #1a0000);
+    box-shadow: 0 0 25px red;
+    transition: 0.4s;
+}
+
+.player-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 50px cyan;
+}
+
+.player-card h3 {
+    margin: 10px 0;
+    color: cyan;
+}
+
+.role {
+    font-weight: bold;
+    color: red;
+}
+
+/* ===== BUTTON ===== */
+.ff-btn {
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    background: linear-gradient(45deg, red, orange, yellow);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: black;
+    text-transform: uppercase;
+    box-shadow: 0 0 20px red;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 20px red; }
+    to { box-shadow: 0 0 50px yellow; }
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO ANIMATION -->
+<div id="intro">
+    <h1>🔥 AK ELITE ESPORTS 🔥</h1>
+    <p>Entering The Battlefield...</p>
+</div>
+
+<header>
+    <div class="logo">AK</div>
+    <h1>AK ELITE ESPORTS 🎮</h1>
+    <p>MASTER Ranked Competitive Squad</p>
+</header>
+
+<!-- TEAM LEADER -->
+<section class="section">
+    <h2>👑 Team Leader</h2>
+    <p><strong>AK</strong> – RUSHER</p>
+    <p>🧠 MASTER MIND | Rank: MASTER | K/D: 4.9</p>
+</section>
+
+<!-- FULL SQUAD -->
+<section class="section">
+    <h2>🔥 FULL ESPORTS SQUAD 🔥</h2>
+
+    <div class="squad-container">
+
+        <div class="player-card">
+            <h3>AK 👑</h3>
+            <p class="role">⚡ RUSHER</p>
+            <p>🧠 MASTER MIND</p>
+            <p>🏆 Rank: MASTER</p>
+            <p>🔥 K/D: 4.9</p>
+        </div>
+
+        <div class="player-card">
+            <h3>ZARA 🎯</h3>
+            <p class="role">🔭 SNIPER</p>
+            <p>🛡 BACKUP</p>
+            <p>🏆 Rank: MASTER</p>
+            <p>🔥 K/D: 4.5</p>
+        </div>
+
+        <div class="player-card">
+            <h3>RAHUL 💀</h3>
+            <p class="role">⚡ RUSHER</p>
+            <p>🎯 ONE-TAP</p>
+            <p>🏆 Rank: MASTER</p>
+            <p>🔥 K/D: 5.0</p>
+        </div>
+
+        <div class="player-card">
+            <h3>TOMMY 🚀</h3>
+            <p class="role">🔭 SNIPER</p>
+            <p>⚡ MOVEMENT SPEED</p>
+            <p>🏆 Rank: MASTER</p>
+            <p>🔥 K/D: 4.5</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <button class="ff-btn" onclick="join()">🔥 JOIN AK ELITE 🔥</button>
+</section>
+
+<footer>
+    © 2026 AK ELITE ESPORTS | All Rights Reserved
+</footer>
+
+<script>
+function join() {
+    alert("Send request and join AK ELITE ESPORTS 🔥");
+}
+</script>
+
+</body>
+</html>
